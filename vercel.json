@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/drive-pdf/:fileId/meta",
+      "destination": "/api/drive-pdf?fileId=:fileId&action=meta"
+    },
+    {
+      "source": "/api/drive-pdf/:fileId",
+      "destination": "/api/drive-pdf?fileId=:fileId"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

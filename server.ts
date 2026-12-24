@@ -24,7 +24,7 @@ function parseFilename(contentDisposition: string, fallback: string): string {
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   // Lightweight metadata endpoint so PDF.js knows total file length before fetching 128 KB chunks
   app.get('/api/drive-pdf/:fileId/meta', async (req, res) => {
