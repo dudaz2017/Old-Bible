@@ -1,0 +1,6 @@
+{
+  "name": "Links",
+  "description": "A minimalist one-page hub of PDF and web link buttons backed by Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
