@@ -41,6 +41,10 @@ export default function App() {
     });
   };
 
+  const visibleLinks = import.meta.env.DEV
+    ? LINK_BUTTONS
+    : LINK_BUTTONS.filter((item) => Boolean(item.url || item.downloadUrl));
+
   return (
     <div className="min-h-screen bg-[#202328] text-[#F3F5F7] flex flex-col">
       {/* Main Webpage Body */}
@@ -51,10 +55,10 @@ export default function App() {
           </h1>
         </header>
 
-        {/* 10 Neat Link Buttons with Live View & Direct Download */}
+        {/* Neat Link Buttons with Live View & Direct Download */}
         <nav aria-label="Links">
           <ul className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-            {LINK_BUTTONS.map((item) => {
+            {visibleLinks.map((item) => {
               const downloadHref = resolveDownloadHref(item);
 
               return (
